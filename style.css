@@ -1,0 +1,156 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 20px;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 36px;
+}
+
+/* MENSAJES */
+#mensaje {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 15px;
+    height: 20px;
+}
+
+.exito {
+    color: #00ffae;
+}
+
+.error {
+    color: #ff6b6b;
+}
+
+/* CONTENEDOR */
+.contenedorPrincipal {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+/* PANELES */
+.panelIzquierdo {
+    width: 35%;
+}
+
+.panelDerecho {
+    width: 45%;
+}
+
+#panelEntrada,
+#visor,
+#listaContainer {
+    background: white;
+    color: black;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* VISOR DESTACADO */
+#visor {
+    border-left: 8px solid #28a745;
+    background: #eafff5;
+}
+
+#clienteActual {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2a5298;
+}
+
+/* LISTA */
+ul {
+    list-style: none;
+    padding: 0;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+li {
+    background: #f0f4ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+/* BOTONES CON SIGNIFICADO */
+button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+}
+
+#btnAnotar {
+    background: #28a745;
+}
+
+#btnAtender {
+    background: #007bff;
+}
+
+#btnReiniciar {
+    background: #dc3545;
+}
+
+#btnPausa {
+    background: #6c757d;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* PAUSA */
+.pausado {
+    background-color: #ccc !important;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+#contador {
+    font-weight: bold;
+    margin-top: 10px;
+    color: #1e3c72;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contenedorPrincipal {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .panelIzquierdo,
+    .panelDerecho {
+        width: 90%;
+    }
+}
